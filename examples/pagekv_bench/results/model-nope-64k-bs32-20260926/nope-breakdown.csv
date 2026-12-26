@@ -1,0 +1,12 @@
+input_length,batch,output,phase,metric,dense_ms,pagekv_ms
+65536,32,512,Prefill,covariance estimation,-,105.774
+65536,32,512,Prefill,index build,-,181.438
+65536,32,512,Prefill,- key transformation,-,3.626
+65536,32,512,Prefill,- k-mean,-,126.790
+65536,32,512,Prefill,attn,836.779,832.212
+65536,32,512,Prefill,FFN,1386.096,1386.096
+65536,32,512,Decode (511 forwards),attention,220.0791015625,19.08118438720703
+65536,32,512,Decode (511 forwards),- sparse attention,-,9.905119895935059
+65536,32,512,Decode (511 forwards),- indexer,-,9.080575942993164
+65536,32,512,Decode (511 forwards),FFN,66.22489929199219,66.22489929199219
+65536,32,512,Decode (511 forwards),attention+FFN,285.7734069824219,88.0258560180664

@@ -1,0 +1,41 @@
+{
+  "gpu": 7,
+  "gpu_uuid": "GPU-235fd95b-63da-3410-51a5-a63a84fc4280",
+  "model": "meta-models/Muse-Glimmer-30B@a4e59da52a7bc87ae7251dd5545c0dd437c44b68",
+  "budget": 512,
+  "output": 512,
+  "question": 256,
+  "graphs": true,
+  "blas_preference": "cublaslt",
+  "pagekv_gemm_dtype": "bfloat16",
+  "pagekv_gate_dtype": "float32",
+  "split_gate_min_pages": 4096,
+  "kv_bytes_per_token": 53248,
+  "torch_version": "2.13.0+cu130",
+  "model_revision": "a4e59da52a7bc87ae7251dd5545c0dd437c44b68",
+  "gpu_model": "NVIDIA B200",
+  "source_artifacts": "artifacts/speed-muse-cublaslt-20260921",
+  "contexts": [
+    8192,
+    32768,
+    65536,
+    131072,
+    262144
+  ],
+  "batches": [
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "chunk": 4096,
+  "mem_fraction": 0.93,
+  "decode_steps": 511,
+  "dense_backend": "fa4",
+  "dense_page_size": 128,
+  "pagekv_page_size": 1,
+  "benchmark_scope": "synthetic fixed-batch decode forward; excludes prefill, capture, sampling outside forward and server scheduling",
+  "decomposition_scope": "independent synthetic one-NoPE-layer microbenchmarks, not additive full-model TBT"
+}

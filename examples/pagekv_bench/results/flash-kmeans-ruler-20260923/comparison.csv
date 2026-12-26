@@ -1,0 +1,2 @@
+backend,count,macro,graph_steps,eos_stops,cap_hits
+flash_tf32,130,95.96153846153847,3929,125,5

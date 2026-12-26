@@ -1,0 +1,260 @@
+{
+  "status": "passed",
+  "model": "meta-models/Muse-Glimmer-30B",
+  "model_revision": "a4e59da52a7bc87ae7251dd5545c0dd437c44b68",
+  "context": "RULER16K",
+  "tasks": 13,
+  "samples_per_task": 10,
+  "scope": "Offline task accuracy; shared GPUs; not a timing experiment or a dense comparison",
+  "runs": [
+    {
+      "budget": 64,
+      "protocol": {
+        "config": {
+          "budget": 64,
+          "kmeans_backend": "flash_tf32",
+          "async_index_build": true,
+          "prefill_backend": "fa4"
+        },
+        "expected": 130,
+        "prompts_sha256": "634cfbe6c061329e88f85ef894675d9d4bb066335ce31284fbd97de81a1d68b9",
+        "scoring_sha256": "12345931f187ee70792e4497210eb4d537b18cfcaf8ffc5702557575c679669d",
+        "chunk": 4096,
+        "batch": 1,
+        "temperature": 0,
+        "deterministic_algorithms": true,
+        "torch": "2.13.0+cu130",
+        "blas": "_BlasBackend.Cublaslt",
+        "source_sha256": {
+          "examples/pagekv_bench/ruler_kmeans.py": "72a2d1e056be968a64a97d60f1c36c2f3847af2bd07296a8494ac2a493938725",
+          "python/sglang/srt/layers/attention/pagekv_backend.py": "9b6cf5116c4c1f3f2731545d7fe67d1f313093559f6e65f35930f7322d9f2306",
+          "python/sglang/srt/layers/attention/pagekv/__init__.py": "c022b60cc5d3d0a20004de93374b40f02a70f5a8b8bc2b98e3260412c9502ce5",
+          "python/sglang/srt/layers/attention/pagekv/flash_kmeans.py": "8fd5f82e91df61f612422f11de4732526940d1c072bc8c0953bbd42099ef6c43",
+          "python/sglang/srt/layers/attention/pagekv/kernels.py": "594f92e1c044a199440843aa3079a8eb9084d7a94f4677dd0002d3cbe4280283",
+          "python/sglang/srt/layers/attention/pagekv/kmeans.py": "9df1a3f8a57af90badce375c6fe4a32c539da5d194a1c19c04ac7c59f852f64c",
+          "python/sglang/srt/layers/attention/pagekv/quest.py": "15e45fcf5eb0714a64afac868b1424c893196994e5e1cdda5ec09b23af435c1c",
+          "python/sglang/srt/layers/attention/pagekv/reference.py": "1a461e3ebc135949a2f34b2d19953d0efe4ab5cbbb23ef56f5c13f939dece87d"
+        },
+        "scope": "Archived RULER prompts, fresh paired PageKV arms; not a paper reproduction",
+        "scoring": "third_party/pagekv_reference/kvpage/scoring.py"
+      },
+      "summary": {
+        "count": 130,
+        "expected": 130,
+        "complete": true,
+        "task_scores": {
+          "cwe": {
+            "string_match": 73.0
+          },
+          "fwe": {
+            "string_match": 100.0
+          },
+          "niah_multikey_1": {
+            "string_match": 100.0
+          },
+          "niah_multikey_2": {
+            "string_match": 80.0
+          },
+          "niah_multikey_3": {
+            "string_match": 10.0
+          },
+          "niah_multiquery": {
+            "string_match": 97.5
+          },
+          "niah_multivalue": {
+            "string_match": 92.5
+          },
+          "niah_single_1": {
+            "string_match": 100.0
+          },
+          "niah_single_2": {
+            "string_match": 60.0
+          },
+          "niah_single_3": {
+            "string_match": 90.0
+          },
+          "qa_1": {
+            "string_match": 90.0
+          },
+          "qa_2": {
+            "string_match": 60.0
+          },
+          "vt": {
+            "string_match": 92.0
+          }
+        },
+        "macro": 80.38461538461539
+      },
+      "exit_code": 0,
+      "graph_steps": 4252,
+      "eos_stops": 120,
+      "results_sha256": "6d93eeb45e20c04370989f7de8eed5f2a1aaf9471a91859ff86138d795f37b9a"
+    },
+    {
+      "budget": 128,
+      "protocol": {
+        "config": {
+          "budget": 128,
+          "kmeans_backend": "flash_tf32",
+          "async_index_build": true,
+          "prefill_backend": "fa4"
+        },
+        "expected": 130,
+        "prompts_sha256": "634cfbe6c061329e88f85ef894675d9d4bb066335ce31284fbd97de81a1d68b9",
+        "scoring_sha256": "12345931f187ee70792e4497210eb4d537b18cfcaf8ffc5702557575c679669d",
+        "chunk": 4096,
+        "batch": 1,
+        "temperature": 0,
+        "deterministic_algorithms": true,
+        "torch": "2.13.0+cu130",
+        "blas": "_BlasBackend.Cublaslt",
+        "source_sha256": {
+          "examples/pagekv_bench/ruler_kmeans.py": "72a2d1e056be968a64a97d60f1c36c2f3847af2bd07296a8494ac2a493938725",
+          "python/sglang/srt/layers/attention/pagekv_backend.py": "9b6cf5116c4c1f3f2731545d7fe67d1f313093559f6e65f35930f7322d9f2306",
+          "python/sglang/srt/layers/attention/pagekv/__init__.py": "c022b60cc5d3d0a20004de93374b40f02a70f5a8b8bc2b98e3260412c9502ce5",
+          "python/sglang/srt/layers/attention/pagekv/flash_kmeans.py": "8fd5f82e91df61f612422f11de4732526940d1c072bc8c0953bbd42099ef6c43",
+          "python/sglang/srt/layers/attention/pagekv/kernels.py": "594f92e1c044a199440843aa3079a8eb9084d7a94f4677dd0002d3cbe4280283",
+          "python/sglang/srt/layers/attention/pagekv/kmeans.py": "9df1a3f8a57af90badce375c6fe4a32c539da5d194a1c19c04ac7c59f852f64c",
+          "python/sglang/srt/layers/attention/pagekv/quest.py": "15e45fcf5eb0714a64afac868b1424c893196994e5e1cdda5ec09b23af435c1c",
+          "python/sglang/srt/layers/attention/pagekv/reference.py": "1a461e3ebc135949a2f34b2d19953d0efe4ab5cbbb23ef56f5c13f939dece87d"
+        },
+        "scope": "Archived RULER prompts, fresh paired PageKV arms; not a paper reproduction",
+        "scoring": "third_party/pagekv_reference/kvpage/scoring.py"
+      },
+      "summary": {
+        "count": 130,
+        "expected": 130,
+        "complete": true,
+        "task_scores": {
+          "cwe": {
+            "string_match": 89.0
+          },
+          "fwe": {
+            "string_match": 100.0
+          },
+          "niah_multikey_1": {
+            "string_match": 100.0
+          },
+          "niah_multikey_2": {
+            "string_match": 90.0
+          },
+          "niah_multikey_3": {
+            "string_match": 50.0
+          },
+          "niah_multiquery": {
+            "string_match": 100.0
+          },
+          "niah_multivalue": {
+            "string_match": 100.0
+          },
+          "niah_single_1": {
+            "string_match": 100.0
+          },
+          "niah_single_2": {
+            "string_match": 90.0
+          },
+          "niah_single_3": {
+            "string_match": 100.0
+          },
+          "qa_1": {
+            "string_match": 90.0
+          },
+          "qa_2": {
+            "string_match": 50.0
+          },
+          "vt": {
+            "string_match": 100.0
+          }
+        },
+        "macro": 89.15384615384616
+      },
+      "exit_code": 0,
+      "graph_steps": 3831,
+      "eos_stops": 125,
+      "results_sha256": "b8a25aec4605055f8fa757931bd60959f4e350d73da5fe9629fa6d1df9c13092"
+    },
+    {
+      "budget": 256,
+      "protocol": {
+        "config": {
+          "budget": 256,
+          "kmeans_backend": "flash_tf32",
+          "async_index_build": true,
+          "prefill_backend": "fa4"
+        },
+        "expected": 130,
+        "prompts_sha256": "634cfbe6c061329e88f85ef894675d9d4bb066335ce31284fbd97de81a1d68b9",
+        "scoring_sha256": "12345931f187ee70792e4497210eb4d537b18cfcaf8ffc5702557575c679669d",
+        "chunk": 4096,
+        "batch": 1,
+        "temperature": 0,
+        "deterministic_algorithms": true,
+        "torch": "2.13.0+cu130",
+        "blas": "_BlasBackend.Cublaslt",
+        "source_sha256": {
+          "examples/pagekv_bench/ruler_kmeans.py": "72a2d1e056be968a64a97d60f1c36c2f3847af2bd07296a8494ac2a493938725",
+          "python/sglang/srt/layers/attention/pagekv_backend.py": "9b6cf5116c4c1f3f2731545d7fe67d1f313093559f6e65f35930f7322d9f2306",
+          "python/sglang/srt/layers/attention/pagekv/__init__.py": "c022b60cc5d3d0a20004de93374b40f02a70f5a8b8bc2b98e3260412c9502ce5",
+          "python/sglang/srt/layers/attention/pagekv/flash_kmeans.py": "8fd5f82e91df61f612422f11de4732526940d1c072bc8c0953bbd42099ef6c43",
+          "python/sglang/srt/layers/attention/pagekv/kernels.py": "594f92e1c044a199440843aa3079a8eb9084d7a94f4677dd0002d3cbe4280283",
+          "python/sglang/srt/layers/attention/pagekv/kmeans.py": "9df1a3f8a57af90badce375c6fe4a32c539da5d194a1c19c04ac7c59f852f64c",
+          "python/sglang/srt/layers/attention/pagekv/quest.py": "15e45fcf5eb0714a64afac868b1424c893196994e5e1cdda5ec09b23af435c1c",
+          "python/sglang/srt/layers/attention/pagekv/reference.py": "1a461e3ebc135949a2f34b2d19953d0efe4ab5cbbb23ef56f5c13f939dece87d"
+        },
+        "scope": "Archived RULER prompts, fresh paired PageKV arms; not a paper reproduction",
+        "scoring": "third_party/pagekv_reference/kvpage/scoring.py"
+      },
+      "summary": {
+        "count": 130,
+        "expected": 130,
+        "complete": true,
+        "task_scores": {
+          "cwe": {
+            "string_match": 90.0
+          },
+          "fwe": {
+            "string_match": 100.0
+          },
+          "niah_multikey_1": {
+            "string_match": 100.0
+          },
+          "niah_multikey_2": {
+            "string_match": 100.0
+          },
+          "niah_multikey_3": {
+            "string_match": 100.0
+          },
+          "niah_multiquery": {
+            "string_match": 100.0
+          },
+          "niah_multivalue": {
+            "string_match": 100.0
+          },
+          "niah_single_1": {
+            "string_match": 100.0
+          },
+          "niah_single_2": {
+            "string_match": 100.0
+          },
+          "niah_single_3": {
+            "string_match": 100.0
+          },
+          "qa_1": {
+            "string_match": 90.0
+          },
+          "qa_2": {
+            "string_match": 50.0
+          },
+          "vt": {
+            "string_match": 100.0
+          }
+        },
+        "macro": 94.61538461538461
+      },
+      "exit_code": 0,
+      "graph_steps": 3743,
+      "eos_stops": 126,
+      "results_sha256": "c29ec5c0a6668e0d4cc826551bd2e5bbf5e1362538f6254a859b27bb6a70aa53"
+    }
+  ]
+}

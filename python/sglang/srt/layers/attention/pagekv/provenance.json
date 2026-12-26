@@ -1,0 +1,31 @@
+{
+  "source": "MiniSGL paging implementation",
+  "commit": "df323e4d4103c268672cefeee2a36055f63f81f2",
+  "files": {
+    "reference.py": "24111c8c4e5fbcb2a3c61affa45c6a15874b5eb3e09e1082c4204af2ce88be59",
+    "kernels.py": "e3b4d3bc5dae295baeb4c9a78e1500a6ba1d0791956ca5c26ea64913ea0a77d4"
+  },
+  "algorithm_reference": "reference implementation@1814262",
+  "local_changes": [
+    {
+      "file": "kernels.py",
+      "description": "Widen physical token addresses to int64 before KV element-offset multiplication; prevents overflow at BS32/256K/2KV/128d.",
+      "sha256": "bd90d5b861ffd2c3669d963d3c1ed40a92d9a610405e6d10abe776db3c433b97"
+    },
+    {
+      "file": "kernels.py",
+      "description": "Replace full sorting in fused single/batched gates with repeated sorted top-16 cluster prefixes until the token budget is filled. Preserve selected-address order, empty-page handling and CUDA graph replay; keep FP32 GEMM and legacy fallback.",
+      "sha256": "50a744ae8be6589a29ea7c393e6ba065191917b2a31f23cd4c080644836cb4c8"
+    },
+    {
+      "file": "kernels.py",
+      "description": "Serving opts into BF16 query/centroid GEMM input/output with FP32 gate logits/probabilities. At padded4096 clusters, split per-query-head global softmax and GQA mean/key packing. Default gate_plan dtype remains FP32 for oracle tests.",
+      "sha256": "8329a5715ad3f39f14224cadf22b002b92354db00e32e7420385fc8c7fcc1c07"
+    },
+    {
+      "file": "../pagekv_backend.py",
+      "description": "Merge context and question Moments per prefill chunk instead of retaining raw query tensors. Bound persistent statistics memory independently of context length; preserve sample covariance, context-only ridge, trace matching and GQA pooling. Changes FP32 reduction order.",
+      "sha256": "2709bc1e5b7cc437a6383fab2b714db94527b293c2e9dacd52bd131bbb56a079"
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+Context(k),Method,B=4,B=8,B=16,B=32,B=64,B=128
+8,Dense,366.0,744.3,1442.3,2544.7,4625.3,7035.3
+8,Ours,340.8,698.8,1378.0,2510.7,4505.7,7469.8
+32,Dense,360.3,720.4,1345.7,2246.8,3627.6,capacity_exceeded
+32,Ours,339.6,694.5,1370.7,2496.3,4472.4,capacity_exceeded
+64,Dense,352.7,690.0,1236.4,1910.8,capacity_exceeded,capacity_exceeded
+64,Ours,336.9,691.3,1362.0,2536.3,capacity_exceeded,capacity_exceeded
+128,Dense,337.1,637.5,1046.4,capacity_exceeded,capacity_exceeded,capacity_exceeded
+128,Ours,332.9,680.5,1340.8,capacity_exceeded,capacity_exceeded,capacity_exceeded
+256,Dense,313.5,546.7,capacity_exceeded,capacity_exceeded,capacity_exceeded,capacity_exceeded
+256,Ours,334.4,680.6,capacity_exceeded,capacity_exceeded,capacity_exceeded,capacity_exceeded

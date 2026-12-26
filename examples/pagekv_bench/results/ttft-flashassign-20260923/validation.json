@@ -1,0 +1,63 @@
+{
+  "status": "passed",
+  "repetitions_per_cell": 3,
+  "foreign_gpu_processes": [],
+  "decode_forwards": 0,
+  "torch_precision_policy": [
+    "highest",
+    false,
+    false
+  ],
+  "capacity": [
+    {
+      "input_length": 65536,
+      "batch": 64,
+      "status": "capacity_exceeded",
+      "required_input_tokens": 4194304,
+      "pool_tokens": 2121728,
+      "kv_bytes_lower_bound": 223338299392,
+      "reason": "Full resident batch exceeds matched single-GPU KV pool; uncompressed BF16 KV alone exceeds physical GPU memory for these cells."
+    },
+    {
+      "input_length": 131072,
+      "batch": 32,
+      "status": "capacity_exceeded",
+      "required_input_tokens": 4194304,
+      "pool_tokens": 2121728,
+      "kv_bytes_lower_bound": 223338299392,
+      "reason": "Full resident batch exceeds matched single-GPU KV pool; uncompressed BF16 KV alone exceeds physical GPU memory for these cells."
+    },
+    {
+      "input_length": 131072,
+      "batch": 64,
+      "status": "capacity_exceeded",
+      "required_input_tokens": 8388608,
+      "pool_tokens": 2121728,
+      "kv_bytes_lower_bound": 446676598784,
+      "reason": "Full resident batch exceeds matched single-GPU KV pool; uncompressed BF16 KV alone exceeds physical GPU memory for these cells."
+    }
+  ],
+  "scope": "Offline serial-prefill TTFT and all-index readiness; no serving network or decode",
+  "methods": [
+    "dense_fa4",
+    "pagekv_flash_tf32"
+  ],
+  "requested_cells": 80,
+  "measured_cells": 74,
+  "capacity_exceeded_cells": 6,
+  "measured_batches": 222,
+  "warmup_batches": 74,
+  "same_gpu_and_cpu_affinity_per_pair": true,
+  "export": "Two-method subset of the archived sweep; medians rechecked from per-repeat samples. Not a new benchmark run.",
+  "model": "meta-models/Muse-Glimmer-30B",
+  "model_revision": "a4e59da52a7bc87ae7251dd5545c0dd437c44b68",
+  "measured_inference_source_sha256": {
+    "python/sglang/srt/layers/attention/pagekv_backend.py": "9b6cf5116c4c1f3f2731545d7fe67d1f313093559f6e65f35930f7322d9f2306",
+    "python/sglang/srt/layers/attention/pagekv/reference.py": "563a2cce116660689197b1bc6e1eea0545f85304e3381e1df8f9e622538bf9c1",
+    "python/sglang/srt/layers/attention/pagekv/__init__.py": "c022b60cc5d3d0a20004de93374b40f02a70f5a8b8bc2b98e3260412c9502ce5",
+    "python/sglang/srt/layers/attention/pagekv/flash_kmeans.py": "8fd5f82e91df61f612422f11de4732526940d1c072bc8c0953bbd42099ef6c43",
+    "python/sglang/srt/layers/attention/pagekv/quest.py": "15e45fcf5eb0714a64afac868b1424c893196994e5e1cdda5ec09b23af435c1c",
+    "python/sglang/srt/layers/attention/pagekv/kernels.py": "594f92e1c044a199440843aa3079a8eb9084d7a94f4677dd0002d3cbe4280283",
+    "python/sglang/srt/layers/attention/pagekv/kmeans.py": "9df1a3f8a57af90badce375c6fe4a32c539da5d194a1c19c04ac7c59f852f64c"
+  }
+}

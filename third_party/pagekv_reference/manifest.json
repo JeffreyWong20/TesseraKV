@@ -1,0 +1,9 @@
+{
+  "description": "RULER scorer used by the PageKV accuracy evaluation.",
+  "files": {
+    "kvpage/scoring.py": {
+      "sha256": "12345931f187ee70792e4497210eb4d537b18cfcaf8ffc5702557575c679669d",
+      "revision": "10bbb0aecb3fe940210cd1b08a1a09f93bd12563"
+    }
+  }
+}

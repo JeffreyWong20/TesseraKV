@@ -1,0 +1,31 @@
+Context(k),Batch,Phase,Metric,Dense(ms),B512(ms),B128(ms)
+32,64,Prefill,covariance estimation,-,123.514,123.514
+32,64,Prefill,index build,-,445.722,445.722
+32,64,Prefill,- key transformation,-,3.692,3.692
+32,64,Prefill,- k-mean,-,371.603,371.603
+32,64,Prefill,attn,442.937,442.937,442.937
+32,64,Prefill,FFN,1339.476,1339.476,1339.476
+32,64,Decode,attention,0.364,0.061,0.054
+32,64,Decode,- sparse attention,-,0.042,0.036
+32,64,Decode,- all others inside attention,-,0.025,0.025
+32,64,Decode,ffn,0.156,0.156,0.156
+64,32,Prefill,covariance estimation,-,111.923,111.923
+64,32,Prefill,index build,-,648.124,648.124
+64,32,Prefill,- key transformation,-,3.637,3.637
+64,32,Prefill,- k-mean,-,601.511,601.511
+64,32,Prefill,attn,874.684,874.684,874.684
+64,32,Prefill,FFN,1331.260,1331.260,1331.260
+64,32,Decode,attention,0.365,0.048,0.044
+64,32,Decode,- sparse attention,-,0.029,0.025
+64,32,Decode,- all others inside attention,-,0.025,0.026
+64,32,Decode,ffn,0.150,0.150,0.150
+128,16,Prefill,covariance estimation,-,106.439,106.439
+128,16,Prefill,index build,-,1023.988,1023.988
+128,16,Prefill,- key transformation,-,3.199,3.199
+128,16,Prefill,- k-mean,-,997.554,997.554
+128,16,Prefill,attn,1806.443,1806.443,1806.443
+128,16,Prefill,FFN,1356.050,1356.050,1356.050
+128,16,Decode,attention,0.362,0.045,0.042
+128,16,Decode,- sparse attention,-,0.022,0.019
+128,16,Decode,- all others inside attention,-,0.028,0.030
+128,16,Decode,ffn,0.149,0.149,0.149

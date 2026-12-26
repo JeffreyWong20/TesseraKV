@@ -1,0 +1,14 @@
+task,flash_tf32
+cwe,100.0
+fwe,100.0
+niah_multikey_1,100.0
+niah_multikey_2,100.0
+niah_multikey_3,100.0
+niah_multiquery,100.0
+niah_multivalue,97.5
+niah_single_1,100.0
+niah_single_2,100.0
+niah_single_3,100.0
+qa_1,90.0
+qa_2,60.0
+vt,100.0

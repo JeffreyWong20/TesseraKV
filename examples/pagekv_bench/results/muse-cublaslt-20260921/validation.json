@@ -1,0 +1,14 @@
+{
+  "state": "passed",
+  "measured_tps_cells": 40,
+  "capacity_exceeded_cells": 20,
+  "breakdown_cases": 8,
+  "checks": [
+    "cuBLASLt preference for both methods",
+    "CUDA Graph decode",
+    "no admitted GPU contention",
+    "CSV matches raw measurements",
+    "complete grid with explicit capacity limits"
+  ],
+  "time": 1789954742.9859989
+}

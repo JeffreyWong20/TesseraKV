@@ -1,0 +1,22 @@
+{
+  "model": {
+    "status": "passed",
+    "gpu": 0,
+    "foreign_gpu_processes": [],
+    "measured_batches": 6,
+    "warmups": 2,
+    "measured_graph_decode_forwards": 3066,
+    "source_hashes_unchanged": true,
+    "scope": "Offline common-arrival serial-prefill fixed batch; includes first-token sampling and residual index wait; no network, external queue, tokenization or model loading"
+  },
+  "nope": {
+    "status": "passed",
+    "gpu": 1,
+    "foreign_gpu_processes": [],
+    "prefill_attention_output_check": true,
+    "decode_graph_eager_first_last_check": true,
+    "decode_selected_address_range_check": true,
+    "decode_forwards_per_sequence": 511
+  },
+  "export_scope": "Two-method Dense FA4 / PageKV FlashAssign TF32 results; archived measurements, no rerun during export."
+}
