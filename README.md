@@ -1,11 +1,11 @@
 <div align="center">
 
+# [ICLR'2027] TesseraKV: KV Paging via Co-retrieval
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/tesserakv-logo-dark.png">
   <img src="assets/tesserakv-logo.png" alt="TesseraKV" width="480">
 </picture>
-
-# [ICLR'2027] TesseraKV: KV Paging via Co-retrieval
 
 [![Paper](https://img.shields.io/badge/ArXiv-Paper-brown)](https://arxiv.org/abs/2611.38220)
 [![Hugging Face](https://img.shields.io/badge/HuggingFace-Paper-FFD21E)](https://huggingface.co/papers/2611.38220)
