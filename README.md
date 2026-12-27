@@ -190,15 +190,16 @@ python -m pytest -q test/pagekv --confcutdir=test/pagekv
 | [`examples/pagekv_bench/`](examples/pagekv_bench) | Benchmarks, recorded results, and the detailed [implementation guide](examples/pagekv_bench/README.md) |
 | [`test/pagekv/`](test/pagekv) | Tests |
 
-## TODO
+## Roadmap
 
-- Only global-attention layers use paging. In the evaluated model, these layers
-  have no rotary position embeddings. Add code to support the RoPE model.
-- Add Multi-turn code.
-- Add CPU offloading code.
+This release supports single-turn requests on models whose global-attention
+layers don't use rotary position embeddings (RoPE). We plan to add:
 
-See [Current scope](examples/pagekv_bench/README.md#current-scope) for what is
-supported today.
+- [ ] RoPE models
+- [ ] Multi-turn conversations
+- [ ] CPU offloading of the KV cache
+
+See [Current scope](examples/pagekv_bench/README.md#current-scope) for details.
 
 ## Acknowledgments
 
