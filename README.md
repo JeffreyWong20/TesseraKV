@@ -1,7 +1,5 @@
 <div align="center">
 
-# [ICLR'2027] TesseraKV: KV Paging via Co-retrieval
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/tesserakv-logo-dark.png">
   <img src="assets/tesserakv-logo.png" alt="TesseraKV" width="480">
